@@ -1,4 +1,3 @@
-[README_everpeak.md](https://github.com/user-attachments/files/36409421/README_everpeak.md)
 # everpeak-analysis# EverPeak Retail Analysis – Sprint 7
 
 Análisis estadístico del caso EverPeak: limpieza de datos, distribuciones, detección y tratamiento de outliers y segmentación de clientes.
